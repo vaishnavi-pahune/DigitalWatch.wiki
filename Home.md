@@ -1,2 +1,2 @@
 Welcome to the DigitalWatch wiki!
-![Screenshot (6)](https://user-images.githubusercontent.com/103835553/166725673-79590f27-f0ac-4ee4-9878-ba5674792e8f.png)
+![Screenshot (7)](https://user-images.githubusercontent.com/103835553/166728261-1b1c75a7-780a-4f35-8807-0a5dafc4d29b.png)
